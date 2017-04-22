@@ -1,0 +1,1 @@
+Esta página guarda um tutorial (atualizado, sempre que possível) sobre como instalar e configurar o ambiente e as ferramenta s de desenvolvimento necessárias para uma construção (build) bem-sucedida do LASO no Windows.
