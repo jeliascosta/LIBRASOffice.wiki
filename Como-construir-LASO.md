@@ -1,1 +1,0 @@
-Esta página guarda um tutorial (atualizado, sempre que possível) sobre como i stalar e configurar o ambiente e as ferramenta s necessáras para uma construção (build) bem-sucedida do LASO.
