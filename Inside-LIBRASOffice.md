@@ -10,7 +10,7 @@ Resumo do algoritmo por trás do LIBRASOffice:
 
 * Capturar linha de log, analisar e exibir sinal correspondente. (Frontend)
 
-Este process foi estabelecido de forma a poder ser repetido em outros programas.
+Este processo foi estabelecido de forma a poder ser repetido em outros programas.
 
 Talvez seja possível desenvolver um sistema operacional todo adaptado!
 
