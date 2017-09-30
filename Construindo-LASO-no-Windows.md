@@ -22,4 +22,7 @@ Visual Studio 2015 (pode ser a Community Edition) vs2015.3.com_enu.iso
 Após seguir o todos os passos do tutorial, teremos os executáveis da última versão de desenvolvimento do LibreOffice disponíveis em algum sub-diretório do diretório core (geralmente core/instdir/program/).
 
 A partir deste momento, estamos prontos para construir o LIBRASOffice para Windows.
-Digite os seguintes comandos no terminal Cygwin:
+Digite os seguintes comandos no terminal Cygwin, dentro do diretório ~/lode/dev/:
+git clone https://github.com/jeliascosta/LASOBack.git
+cd LASOBack
+cp autogen.input.windows autogen.input
