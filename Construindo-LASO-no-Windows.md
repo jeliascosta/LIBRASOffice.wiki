@@ -5,7 +5,7 @@ Da página oficial o lode "é um projeto que ajuda você a configurar um ambient
 O objetivo é simplificar a configuração das dependências e ferramentas necessárias para construir o LibreOffice. Isso visa obter novos desenvolvedores de forma rápida e também ajudar a configurar os escravos tinderbox e jenkins.
 * lode é destinado a funcionar bem para construções no branch master. Atualmente, isso é LibreOffice 5.4 e superior. *"
 
-Esta página oficial apresenta um bom tutorial (em inglês) para instalar e inicializar o lode:
+Esta página oficial apresenta um bom tutorial (em inglês) para instalar e inicializar o lode, tópico "Getting Started":
 
 <https://wiki.documentfoundation.org/Development/lode>
 
@@ -23,6 +23,10 @@ Após seguir o todos os passos do tutorial, teremos os executáveis da última v
 
 A partir deste momento, estamos prontos para construir o LIBRASOffice para Windows.
 Digite os seguintes comandos no terminal Cygwin, dentro do diretório ~/lode/dev/:
-git clone https://github.com/jeliascosta/LASOBack.git
-cd LASOBack
-cp autogen.input.windows autogen.input
+
+     git clone https://github.com/jeliascosta/LASOBack.git
+     cd LASOBack
+     cp autogen.input.windows autogen.input
+     ./autogen.sh
+
+
