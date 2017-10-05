@@ -10,10 +10,9 @@ Esta página oficial apresenta um bom tutorial (em inglês) para instalar e inic
 <https://wiki.documentfoundation.org/Development/lode>
 
 Pré-requisitos:
-Visual Studio 2015 (pode ser a Community Edition) vs2015.3.com_enu.iso 
+Visual Studio 2013 (pode ser a Community Edition) vs2015.3.com_enu.iso
 
 <https://download.microsoft.com/download/b/e/d/bedddfc4-55f4-4748-90a8-ffe38a40e89f/vs2015.3.com_enu.iso?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-PIIgaKBUbcLhzORUwJi.HQ&tduid=(c0514cb88e53ffa78487a4399fb8fc7b)(256380)(2459594)(TnL5HPStwNw-PIIgaKBUbcLhzORUwJi.HQ)()>
-
 
 32-bit Java Development Kit (JDK) jdk-8u111-windows-i586.exe ou mais novo 
 
