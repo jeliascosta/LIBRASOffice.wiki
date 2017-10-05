@@ -27,5 +27,7 @@ Digite os seguintes comandos no terminal Cygwin, dentro do diretório ~/lode/dev
      cd LASOBack
      cp autogen.input.windows autogen.input
      ./autogen.sh
+     make -k
+
 
 
