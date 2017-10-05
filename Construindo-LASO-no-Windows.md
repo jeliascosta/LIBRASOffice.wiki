@@ -10,11 +10,12 @@ Esta página oficial apresenta um bom tutorial (em inglês) para instalar e inic
 <https://wiki.documentfoundation.org/Development/lode>
 
 Pré-requisitos:
+
 Visual Studio 2013 Update 5 (pode ser a gratuita Community Edition) vs2013.5_ce_enu.iso
 
 <http://download.microsoft.com/download/A/A/D/AAD1AA11-FF9A-4B3C-8601-054E89260B78/vs2013.5_ce_enu.iso>
 
-32-bit Java Development Kit (JDK) jdk-8u111-windows-i586.exe ou mais novo 
+32-bit Java Development Kit (JDK), última sub-versão da versão 8. 
 
 <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
 
