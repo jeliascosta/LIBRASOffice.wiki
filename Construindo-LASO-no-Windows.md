@@ -10,7 +10,7 @@ Esta página oficial apresenta um bom tutorial (em inglês) para instalar e inic
 <https://wiki.documentfoundation.org/Development/lode>
 
 Pré-requisitos:
-Visual Studio 2013 (pode ser a Community Edition) vs2013.5_ce_enu.iso
+Visual Studio 2013 Update 5 (pode ser a Community Edition) vs2013.5_ce_enu.iso
 
 <http://download.microsoft.com/download/A/A/D/AAD1AA11-FF9A-4B3C-8601-054E89260B78/vs2013.5_ce_enu.iso>
 
